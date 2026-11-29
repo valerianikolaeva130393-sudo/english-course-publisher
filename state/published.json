@@ -1828,6 +1828,14 @@
     "s3_day29_morning:audio": {
       "message_id": 548,
       "sent_at": "2026-11-29T12:05:20+03:00"
+    },
+    "s3_day29_practice:text": {
+      "message_id": 549,
+      "sent_at": "2026-11-29T14:19:28+03:00"
+    },
+    "s3_day29_practice:poll": {
+      "message_id": 550,
+      "sent_at": "2026-11-29T14:19:29+03:00"
     }
   }
 }
