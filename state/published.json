@@ -1904,6 +1904,18 @@
     "s4_day01_morning:audio": {
       "message_id": 569,
       "sent_at": "2026-12-01T08:16:15+03:00"
+    },
+    "s4_day01_practice:text": {
+      "message_id": 570,
+      "sent_at": "2026-12-01T14:00:06+03:00"
+    },
+    "s4_day01_practice:audio": {
+      "message_id": 571,
+      "sent_at": "2026-12-01T14:00:08+03:00"
+    },
+    "s4_day01_practice:poll": {
+      "message_id": 572,
+      "sent_at": "2026-12-01T14:00:09+03:00"
     }
   }
 }
