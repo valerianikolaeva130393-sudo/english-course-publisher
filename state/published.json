@@ -1896,6 +1896,14 @@
     "season3_final_polls:poll07": {
       "message_id": 565,
       "sent_at": "2026-11-30T19:08:39+03:00"
+    },
+    "s4_day01_morning:text": {
+      "message_id": 568,
+      "sent_at": "2026-12-01T08:16:13+03:00"
+    },
+    "s4_day01_morning:audio": {
+      "message_id": 569,
+      "sent_at": "2026-12-01T08:16:15+03:00"
     }
   }
 }
