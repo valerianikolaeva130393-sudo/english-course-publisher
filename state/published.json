@@ -1916,6 +1916,14 @@
     "s4_day01_practice:poll": {
       "message_id": 572,
       "sent_at": "2026-12-01T14:00:09+03:00"
+    },
+    "s4_day02_morning:text": {
+      "message_id": 573,
+      "sent_at": "2026-12-02T07:58:34+03:00"
+    },
+    "s4_day02_morning:audio": {
+      "message_id": 574,
+      "sent_at": "2026-12-02T07:58:36+03:00"
     }
   }
 }
