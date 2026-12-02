@@ -1924,6 +1924,18 @@
     "s4_day02_morning:audio": {
       "message_id": 574,
       "sent_at": "2026-12-02T07:58:36+03:00"
+    },
+    "s4_day02_practice:text": {
+      "message_id": 575,
+      "sent_at": "2026-12-02T20:20:13+03:00"
+    },
+    "s4_day02_practice:audio": {
+      "message_id": 576,
+      "sent_at": "2026-12-02T20:20:15+03:00"
+    },
+    "s4_day02_practice:poll": {
+      "message_id": 577,
+      "sent_at": "2026-12-02T20:20:17+03:00"
     }
   }
 }
