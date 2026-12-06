@@ -1996,6 +1996,14 @@
     "s4_day05_practice:poll": {
       "message_id": 592,
       "sent_at": "2026-12-05T18:18:13+03:00"
+    },
+    "s4_day06_morning:text": {
+      "message_id": 593,
+      "sent_at": "2026-12-06T10:23:20+03:00"
+    },
+    "s4_day06_morning:audio": {
+      "message_id": 594,
+      "sent_at": "2026-12-06T10:23:22+03:00"
     }
   }
 }
