@@ -2004,6 +2004,18 @@
     "s4_day06_morning:audio": {
       "message_id": 594,
       "sent_at": "2026-12-06T10:23:22+03:00"
+    },
+    "s4_day06_practice:text": {
+      "message_id": 595,
+      "sent_at": "2026-12-06T13:52:21+03:00"
+    },
+    "s4_day06_practice:audio": {
+      "message_id": 596,
+      "sent_at": "2026-12-06T13:52:23+03:00"
+    },
+    "s4_day06_practice:poll": {
+      "message_id": 597,
+      "sent_at": "2026-12-06T13:52:24+03:00"
     }
   }
 }
