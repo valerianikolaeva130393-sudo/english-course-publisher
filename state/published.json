@@ -2028,6 +2028,18 @@
     "s4_day07_morning:audio": {
       "message_id": 600,
       "sent_at": "2026-12-07T19:16:25+03:00"
+    },
+    "s4_day07_practice:text": {
+      "message_id": 601,
+      "sent_at": "2026-12-07T19:54:08+03:00"
+    },
+    "s4_day07_practice:audio": {
+      "message_id": 602,
+      "sent_at": "2026-12-07T19:54:11+03:00"
+    },
+    "s4_day07_practice:poll": {
+      "message_id": 603,
+      "sent_at": "2026-12-07T19:54:12+03:00"
     }
   }
 }
