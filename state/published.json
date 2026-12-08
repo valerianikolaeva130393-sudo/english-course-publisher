@@ -2040,6 +2040,14 @@
     "s4_day07_practice:poll": {
       "message_id": 603,
       "sent_at": "2026-12-07T19:54:12+03:00"
+    },
+    "s4_day08_morning:text": {
+      "message_id": 604,
+      "sent_at": "2026-12-08T08:01:34+03:00"
+    },
+    "s4_day08_morning:audio": {
+      "message_id": 605,
+      "sent_at": "2026-12-08T08:01:36+03:00"
     }
   }
 }
