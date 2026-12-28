@@ -2432,6 +2432,10 @@
     "s4_day28_morning:audio": {
       "message_id": 708,
       "sent_at": "2026-12-28T15:37:37+03:00"
+    },
+    "s4_day28_bonus:text": {
+      "message_id": 709,
+      "sent_at": "2026-12-28T18:38:01+03:00"
     }
   }
 }
