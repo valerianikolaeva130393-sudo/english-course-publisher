@@ -2472,6 +2472,18 @@
     "s4_day30_morning:audio": {
       "message_id": 718,
       "sent_at": "2026-12-30T14:34:05+03:00"
+    },
+    "s4_day30_practice:text": {
+      "message_id": 719,
+      "sent_at": "2026-12-30T16:02:03+03:00"
+    },
+    "s4_day30_practice:audio": {
+      "message_id": 720,
+      "sent_at": "2026-12-30T16:02:05+03:00"
+    },
+    "s4_day30_practice:poll": {
+      "message_id": 721,
+      "sent_at": "2026-12-30T16:02:07+03:00"
     }
   }
 }
