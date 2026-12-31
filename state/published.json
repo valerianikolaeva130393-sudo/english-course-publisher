@@ -2492,6 +2492,38 @@
     "s4_day31_morning:audio": {
       "message_id": 723,
       "sent_at": "2026-12-31T11:41:45+03:00"
+    },
+    "season4_final_polls:poll01": {
+      "message_id": 724,
+      "sent_at": "2026-12-31T14:56:14+03:00"
+    },
+    "season4_final_polls:poll02": {
+      "message_id": 725,
+      "sent_at": "2026-12-31T14:56:15+03:00"
+    },
+    "season4_final_polls:poll03": {
+      "message_id": 726,
+      "sent_at": "2026-12-31T14:56:17+03:00"
+    },
+    "season4_final_polls:poll04": {
+      "message_id": 727,
+      "sent_at": "2026-12-31T14:56:18+03:00"
+    },
+    "season4_final_polls:poll05": {
+      "message_id": 728,
+      "sent_at": "2026-12-31T14:56:20+03:00"
+    },
+    "season4_final_polls:poll06": {
+      "message_id": 729,
+      "sent_at": "2026-12-31T14:56:21+03:00"
+    },
+    "season4_final_polls:poll07_audio": {
+      "message_id": 730,
+      "sent_at": "2026-12-31T14:56:23+03:00"
+    },
+    "season4_final_polls:poll07": {
+      "message_id": 731,
+      "sent_at": "2026-12-31T14:56:24+03:00"
     }
   }
 }
