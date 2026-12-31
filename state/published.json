@@ -2524,6 +2524,14 @@
     "season4_final_polls:poll07": {
       "message_id": 731,
       "sent_at": "2026-12-31T14:56:24+03:00"
+    },
+    "season4_congratulations:image": {
+      "message_id": 732,
+      "sent_at": "2026-12-31T16:54:53+03:00"
+    },
+    "season4_congratulations:text": {
+      "message_id": 733,
+      "sent_at": "2026-12-31T16:54:55+03:00"
     }
   }
 }
