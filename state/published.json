@@ -2552,6 +2552,10 @@
     "s5_day01_morning:audio": {
       "message_id": 740,
       "sent_at": "2027-01-01T16:01:59+03:00"
+    },
+    "s5_day01_practice:text": {
+      "message_id": 741,
+      "sent_at": "2027-01-01T18:13:20+03:00"
     }
   }
 }
